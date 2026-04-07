@@ -40,7 +40,7 @@ This project analyzes publicly available Shopify App Store data to identify key 
 ---
 
 ## 📈 Dashboard
-This dashboard was created in Power BI. A PDF version of the report is included in this repository.
+[View Project PDF](./Kelly%20Deosaran-Ahmad%20Power%20BI%20Project.pdf)
 
 ---
 
